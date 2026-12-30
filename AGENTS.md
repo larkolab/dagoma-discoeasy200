@@ -1,6 +1,7 @@
 # Dagoma DiscoEasy200: notes for coding agents
 
-Calibration history, current values and restore steps are in `README.md`. Read it first and update it when a value changes.
+Current values, lessons and restore steps are in `README.md`. Read it first and update it when a value changes.
+`HISTORY.md` holds past measurements: read it only to diagnose a drift or a failed print, never take a current value from it. Add dated measurements there, not in `README.md`.
 
 ## Language
 Code, file names, program messages and docs in English. Talk to the user in French.
