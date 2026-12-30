@@ -45,7 +45,7 @@ Measurements and failed attempts behind these points are in `HISTORY.md`.
 6. Send the output file with `calibrate`, option 7. Avoid draughts and check the low corners (back left, front right) during the first two hours.
 7. Let the part cool for 15 to 20 minutes before removing it. Cut off the brim and discs.
 
-The compensation is full up to 0.5 mm of height and fades out at 4 mm. Its twist value (`TWIST`, 0.30 mm) was measured on 2026-12-29: measure again and update it if the bed is moved or adjusted. Never apply it twice to the same file.
+The compensation is full up to 0.5 mm of height and fades out at 4 mm. Its twist value (`TWIST`, 0.30 mm) was measured on 2026-12-29 and used successfully on a 98 x 81 mm part: measure again and update it if the bed is moved or adjusted. Never apply it twice to the same file.
 
 ## Still to do
 

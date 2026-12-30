@@ -78,7 +78,7 @@ A good-looking first layer does not rule out warping: the corners lifted later. 
 The old film was replaced by a thin adhesive BuildTak 2 sheet (the white warning text is printed on it, it is not a protective layer). Full recalibration:
 
 - **X axis**: left Z screw turned 0.22 turn, average left/right difference now +0.01 mm.
-- **Twist**: +/-0.30 mm at the corners (was 0.215), centre 0.19 mm higher than the corner average (was 0.07). Cause unknown; the bed is seated and no bubble was found. `TWIST` in `twist_compensation.py` was updated to 0.30, not yet tried on a print.
+- **Twist**: +/-0.30 mm at the corners (was 0.215), centre 0.19 mm higher than the corner average (was 0.07). Cause unknown; the bed is seated and no bubble was found. `TWIST` in `twist_compensation.py` was updated to 0.30. First print with it on 2026-12-30: a 98 x 81 mm flat-backed part (0.3 mm first layer, 6 mm brim), good result.
 - **Paper test**: the first two attempts gave -0.05 and +0.05 because of a hardened drop, about 0.5 mm long, under the nozzle. After hot cleaning and unloading the filament: -0.65.
 - **Slicer offset**: -0.10 (three `G29` runs, 0.54 mm each time).
 
