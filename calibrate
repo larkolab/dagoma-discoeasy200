@@ -1,0 +1,5 @@
+#!/bin/sh
+# Start the calibration assistant (creates its Python environment on first run).
+cd "$(dirname "$(readlink -f "$0")")" || exit 1
+[ -x .venv/bin/python ] && .venv/bin/python -c 'import serial' 2>/dev/null || { python3 -m venv .venv && .venv/bin/pip -q install pyserial; } || exit 1
+exec .venv/bin/python calibrate.py "$@"
