@@ -28,7 +28,7 @@ Code, file names, program messages and docs in English. Talk to the user in Fren
 - After changing `M851`, measure `z_offset` again (option 4 of `calibrate`).
 
 ## Known limits
-- BuildTak 2 film since 2026-12-29: no acetone, no nozzle contact. Print small parts one at a time at X100 Y40.
+- BuildTak 2 film since 2026-12-29: no acetone, no nozzle contact. Print small parts one at a time at X100 Y40, and wide ones at the bed centre with twist compensation. Silk PLA has its own settings: see "Printing silk PLA" in `README.md`.
 - G-code sliced before 2026-12-29 22:44 (`z_offset = -0.17`) is out of date: slice it again before printing.
 - The bed has a twist of about +/-0.3 mm at the corners that the left Z screw cannot fix. For large parts, run `twist_compensation.py` once on the sliced file.
 - Large parts need glue stick, corner discs and the fan off: see "Printing large parts" in `README.md`.

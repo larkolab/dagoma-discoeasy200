@@ -92,3 +92,16 @@ The old film was replaced by a thin adhesive BuildTak 2 sheet (the white warning
 
 ### 9. Small parts
 Print them one at a time at X100 Y40 with the brim and anti-warp presets (mushroom, flame and sprout came out well). A plate of three at X62, X100 and X138 failed: the right-hand part came loose. Likely cause: the bed twist, calculated 0.10 mm low there.
+
+### 10. Silk PLA (2026-12-31)
+ELEGOO PLA Silk Blue Green Orange, label 200 to 220 °C. Part: 66 x 19 mm base, 42 mm high.
+
+- **Extrusion test** (5 cm at 1 mm/s, then 5 cm at 2 mm/s, head raised): clicking at 205 °C, none at 215 °C. Ordinary black and red PLA passed at 205 °C.
+
+| Try | Position | First layer | Brim | Adhesive | Result |
+|---|---|---|---|---|---|
+| 1 | X100 Y40 | 215 °C, 0.2 mm, 17 mm/s | 6 mm | none recorded | right end of the brim lifted |
+| 2 | X100 Y40 | 215 °C, 0.3 mm, 12 mm/s | 10 mm | glue | came off during the brim |
+| 3 | X100 Y111, twist compensation | 220 °C, 0.3 mm, 12 mm/s | 10 mm | 3DLAC stick, smoothed | brim held at first, left end lifted after about 40 minutes; finished in 132 min, slightly deformed |
+
+Likely main cause of the first two failures: the bed twist, calculated about 0.2 mm low under the front right end of the brim. Not proven, since several settings changed together.
